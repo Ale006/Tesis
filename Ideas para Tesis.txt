@@ -68,7 +68,7 @@ La responsiblidad de la Administacion del Estado por incidentes de cibersegurida
 
 
 
-PROQUEST 7
+PROQUEST 17
 
 España - Revista cientifica
 Conocimiento y comportamiento de progenitores españoles en Redes Sociales en relación a los menores. Diseño y aplicación de un cuestionario --> https://www.proquest.com/docview/2685413017/436E67FAC4C04EDFPQ/2
@@ -90,7 +90,6 @@ Invasión de privacidad en redes sociales --> https://www.proquest.com/docview/2
 
 Mexico - Periodico
 Cuídalos en Internet: Primarias: Bases Sólidas. Redes sociales. Es vital acompañar, de cerca, a los niños en su incursión al mundo digital --> https://www.proquest.com/docview/2625979200/857683A58391453FPQ/7
-
 
 Libro - Argentina
 Ciberdelitos : Análisis Doctrinario y Jurisprudencial --> https://www.proquest.com/docview/2675353321/B56AE32A1BB745CDPQ/3
@@ -122,7 +121,7 @@ Seguridad informática: un asunto que es inaplazable: En la actualidad, el mayor
 Revista cientifica - Portugal
 Safe-Pro: Herramienta de entretenimiento y aprendizaje en seguridad informática --> https://www.proquest.com/docview/2493870027/F754E579AB3D45C3PQ/4
 
-REDALYC 5
+REDALYC 10
 
 España - Revista cientifica
 Educando en privacidad en el uso de las redes sociales --> https://www.redalyc.org/articulo.oa?id=535554766007
@@ -153,7 +152,9 @@ Tecnología de contenedores y su aplicación en el aprendizaje de ciberseguridad
 
 Colombia - Revista (Diario)
 Desarrollo de un Juego Formativo para Aportar a la Concienciación en Cibersegu-ridad al Personal de la Escuela Militar de Aviación (Emavi) "Marco Fidel Suárez" de la Fuerza Aérea Colombiana en la ciudad de Cali --> https://www.redalyc.org/articulo.oa?id=673571175011
-25
+
+
+
 FUENTES A REVISAR
 
 Estadisticas de ciberataquees --> https://preyproject.com/es/blog/30-estadisticas-seguridad-informatica
@@ -163,7 +164,7 @@ Educacion en ciberseguridad OEA --> https://www.oas.org/es/sms/cicte/docs/202009
 
 
 
-
+Total --> 35 articulos revisados
 
 
 
