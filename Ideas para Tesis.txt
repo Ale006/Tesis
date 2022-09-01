@@ -1,0 +1,177 @@
+
+IA
+¿De que forma ayudaria la IA al area de seguridad? Brindar mejor seguridad informatica
+**
+
+Titulo de revision sistematica
+EJEMPLo
+Sistema domotico y calidad de vida en hogares de bajos ingresos: Una revision sistematica de 2017 al 2022.
+
+Pregunta
+¿De que manera el sistema domotico mejora la calidad de vida en hogares de bajos ignresos entre 2017 al 2022?
+
+Objetivo
+Determinar de que manera el sistema domotico mejora la calidad de vida en hogares de bajos ingresos, a traves de una revision sistematica del 2017 al 2022.
+
+
+
+PROPUESTA
+Los sistemas de IA en la mejora del desarrollo de la seguidad informatica: Una revision sistematica de 2017 a 2022.
+De que manera el sistema de IA mejora el desarrollo de la seguridad informatica entre 2017 al 2022?
+Determinar de que manera el sistema de IA mejora el desarrollo de la seguridad informatica, a traves de una revision sistematica del 2017 al 2022.
+
+Seguridad informatica y privacidad en perfiles dentro de las redes sociales: Una revision sistematica de 2017 a 2022.
+¿De que manera la seguridad informatica mejora la privacidad de perfiles dentro de las redes sociales entre 2017 a 2022?
+Determinar de que manera la seguridad informatica mejora la privacidad de perfiles dentro de las redes sociales entre 2017 a 2022.
+
+
+
+Con el desarrollo de la tecnologia se ha generado un incremento masivo en el uso de redes sociales, sin embargo la exposicion de los datos privados requeridos por las redes sociales han expuesto en demasia a los usuarios finales, los cuales al no tener una correcta educacion en seguridad informatica no se han percatado de los peligros a los que les puede conducir el no realizar una correcta administracion de sus datos en internet. Estos peligros se han visto evidenciados en robos, extorsiones, secuestros, etc. De esta manera se busca desarrollar un sistema que pueda enseñar al usuario cuales son los riesgos de la infomacion que comparte, asi como brindar en terminos sencillos y entendibles todo lo que puede indicar las politicas de privacidad de las redes sociales. La finalidad de este sistema será que el usuario sea consciene y entienda de una forma simplificada cual es la informacion que comparte y de que manera pueden reducir los riesgos que conlleva una mala gestion de sus datos en internet. 
+
+
+CITAS Y REFERENCIAS USADAS
+
+INTRODUCCION
+(Jimeno Muñoz, 2017: 11). --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842021000100201&lang=pt
+(Jimeno Muñoz, 2017: 40).
+Ciberdelincuencia en el Peru, Ministerio Publico
+Diaz, G., Alzórriz, I., Sancristóbal, E. y Castro,M.(2014)
+Datos Kaspersky --> https://es-la.facebook.com/CriminologiaCriminalistica/posts/1875859175848089/
+Datos de pandas security --> https://www.pandasecurity.com/es/mediacenter/mobile-news/ingenieria-social-2022/
+OCU NUUB --> https://www.zonamovilidad.es/-el-88-personas-acepta-terminos-y-condiciones-en-internet-sin-leerlos
+
+
+FUENTES INVESTIGADAS PERO NO CITADAS
+SCIELO 8
+
+Mexico - Revista cientifica
+Adolescencia y privacidad digital --> https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1405-66662022000200583&lang=pt
+
+Chile - Revista
+Amenazas a la privacidad de los menores de edad a partir del Sharenting --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842020000200105&lang=pt
+
+Mexico - Articulo cientifico
+Después de presionar el botón enviar, se pierde el control sobre la información personal y la privacidad: un caso de estudio en México --> http://www.scielo.pt/scielo.php?script=sci_arttext&pid=S1646-98952017000100009&lang=pt
+
+España - Revista cientifica
+Datos masivos con privacidad y no contra privacidad --> https://scielo.isciii.es/scielo.php?script=sci_arttext&pid=S1886-58872017000200008&lang=pt
+
+Costa Rica - Articulo cientifico
+Como educar a nuestrosijos en ciberseguridad --> https://www.scielo.sa.cr/scielo.php?script=sci_arttext&pid=S1409-42582019000300339&lang=es
+
+Chile - Revista cientifica
+El delito de fraude informatico: Concepto y delimitacion --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842020000100151&lang=es
+
+Chile - Revista cientifica
+La responsiblidad de la Administacion del Estado por incidentes de ciberseguridad --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842021000100201&lang=pt
+
+
+
+
+PROQUEST 7
+
+España - Revista cientifica
+Conocimiento y comportamiento de progenitores españoles en Redes Sociales en relación a los menores. Diseño y aplicación de un cuestionario --> https://www.proquest.com/docview/2685413017/436E67FAC4C04EDFPQ/2
+
+Mexico - Periodico
+Cómo recuperar el control de la privacidad en redes sociales y apps --> https://www.proquest.com/docview/2483990901/436E67FAC4C04EDFPQ/5
+
+Colombia - Periodico
+De Telegram a Tik-Tok: las redes sociales que están utilizando los ciberdelincuentes para realizar actividades criminales --> https://www.proquest.com/docview/2668114724/436E67FAC4C04EDFPQ/13
+
+Mexico - Revista cientifica
+Ciberacoso en estudiantes. Entre amenazas e intimidación y ataques en los videojuegos --> https://www.proquest.com/docview/2693964370/B07307A78E274B48PQ/6
+
+España - Revista cientifica
+Privacy in social networks: analysis of the Spanish teenagers' digital selfrepresentation risks --> https://www.proquest.com/docview/2604079677/857683A58391453FPQ/1g
+
+Mexico - Periodico
+Invasión de privacidad en redes sociales --> https://www.proquest.com/docview/2477473578/857683A58391453FPQ/6
+
+Mexico - Periodico
+Cuídalos en Internet: Primarias: Bases Sólidas. Redes sociales. Es vital acompañar, de cerca, a los niños en su incursión al mundo digital --> https://www.proquest.com/docview/2625979200/857683A58391453FPQ/7
+
+
+Libro - Argentina
+Ciberdelitos : Análisis Doctrinario y Jurisprudencial --> https://www.proquest.com/docview/2675353321/B56AE32A1BB745CDPQ/3
+
+Revista especializada- Colombia
+El reto en educación online es la disciplina para acabar el curso’: Según Renzo Casapía, Head of Latin America de Coursera, gestión de datos, marketing digital, ciberseguridad y liderazgo son las habilidades que más demandan los colombianos en la plataforma. --> https://www.proquest.com/docview/2695846060/E9B2B02E0F684319PQ/1
+
+Libro-Argentina
+Ciberseguridad para Directivos : Riesgos, Control y Eficiencia de Las Tecnologías de la Información --> https://www.proquest.com/docview/2688056886/E9B2B02E0F684319PQ/3
+
+Revista Cientifica - Ecuador
+CIBERSEGURIDAD EN PLATAFORMAS EDUCATIVAS INSTITUCIONALES DE EDUCACIÓN SUPERIOR DE LA PROVINCIA DE TUNGURAHUA - ECUADOR --> https://www.proquest.com/docview/2700011533/E9B2B02E0F684319PQ/7
+
+Revista especializada - Colombia
+Firmas: ¿cómo contolar las ciberamenazas?: Hay tecnologías que contribuyen a evitar que los usuarios sean el principal ‘hueco’ de ciberseguridad para la red de las compañías --> https://www.proquest.com/docview/2708210871/9E8BD10544D64DD5PQ/3
+
+Revista especializada -Colombia
+La demanda de servicios de ciberseguridad creció 40%: Los ataques cibernéticos con fines extorsivos son uno de los principales focos por los cuales las empresas están aumentando sus presupuestos para la protección de datos. --> https://www.proquest.com/docview/2626853387/9E8BD10544D64DD5PQ/6
+
+Revista especializada --> Colombia
+A Reforzar la ciberseguridad --> https://www.proquest.com/docview/2668157517/9E8BD10544D64DD5PQ/10
+
+Revista --> España
+Ciberataques: el riesgo digital constante --> https://www.proquest.com/docview/2638318616/9E8BD10544D64DD5PQ/12
+
+Revista - Colombia
+Seguridad informática: un asunto que es inaplazable: En la actualidad, el mayor reto consiste en mantener la información confidencial de toda la empresa y su infraestructura digital a salvo. --> https://www.proquest.com/docview/2493391619/F754E579AB3D45C3PQ/2
+
+Revista cientifica - Portugal
+Safe-Pro: Herramienta de entretenimiento y aprendizaje en seguridad informática --> https://www.proquest.com/docview/2493870027/F754E579AB3D45C3PQ/4
+
+REDALYC 5
+
+España - Revista cientifica
+Educando en privacidad en el uso de las redes sociales --> https://www.redalyc.org/articulo.oa?id=535554766007
+
+España - Revista cientifica
+Educación, privacidad y redes sociales: una reflexión arendtiana --> https://www.redalyc.org/articulo.oa?id=447551830002
+
+España - Articulo cientifico
+Datos masivos con privacidad y no contra privacidad --> https://www.redalyc.org/journal/783/78351101008/
+
+Colombia - Articulo cientifico
+Prevención de riesgos por ciberseguridad desde la auditoria forense: conjugando el talento humano organizacional --> https://www.redalyc.org/journal/5713/571361695004/
+
+Mexico - Articulo cientifico
+Hechos ciberfísicos: una propuesta de análisis para ciberamenazas en las Estrategias Nacionales de Ciberseguridad --> https://www.redalyc.org/journal/5526/552661588002/
+
+Mexico - Revista
+CONCEPTUALIZACIÓN DE UNA ESTRATEGIA DE CIBERSEGURIDAD PARA LA SEGURIDAD NACIONAL DE MÉXICO --> https://www.redalyc.org/journal/654/65458498003/
+
+Brasil - Revista
+La política brasileña de ciberseguridad como estrategia de liderazgo regional --> https://www.redalyc.org/journal/5526/552656641002/
+
+Colombia - Articulo de investigacion
+CyberDrone: una plataforma de ciberseguridad para detección de ataques a drones --> https://www.redalyc.org/journal/852/85269429003/
+
+
+25
+FUENTES A REVISAR
+
+Estadisticas de ciberataquees --> https://preyproject.com/es/blog/30-estadisticas-seguridad-informatica
+Estadisticas de redes sociales --> https://blog.hootsuite.com/es/125-estadisticas-de-redes-sociales/
+
+Educacion en ciberseguridad OEA --> https://www.oas.org/es/sms/cicte/docs/20200925-ESP-White-Paper-Educacion-en-Ciberseguridad.pdf
+
+
+
+
+
+
+
+
+Sistema inteligente para la gestion de los datos en la empresa ASDAS
+
+-Big data e IA en el analisis de perfiles para la aplicacion de marketing politico
+-De que manera el big data e IA mejora el analisis de perfiles para la aplicacion de marketing politico.
+-Determinar de que manera el big data e IA mejora el analisis de perfiles para la aplicacion de marketing politico.
+
+
+
+BASES DE DATOS DE REVISION
+Solo se trabaja con articulos cientificos
+Scopus, Scielo, Siendirect,Exco.
