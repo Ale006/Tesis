@@ -151,7 +151,8 @@ CyberDrone: una plataforma de ciberseguridad para detección de ataques a drones
 Ecuador - Revista
 Tecnología de contenedores y su aplicación en el aprendizaje de ciberseguridad: una revisión sistemática de literatura --> https://www.redalyc.org/journal/5122/512267931004/
 
-
+Colombia - Revista (Diario)
+Desarrollo de un Juego Formativo para Aportar a la Concienciación en Cibersegu-ridad al Personal de la Escuela Militar de Aviación (Emavi) "Marco Fidel Suárez" de la Fuerza Aérea Colombiana en la ciudad de Cali --> https://www.redalyc.org/articulo.oa?id=673571175011
 25
 FUENTES A REVISAR
 
