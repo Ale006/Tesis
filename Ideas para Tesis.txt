@@ -44,11 +44,8 @@ OCU NUUB --> https://www.zonamovilidad.es/-el-88-personas-acepta-terminos-y-cond
 FUENTES INVESTIGADAS PERO NO CITADAS
 SCIELO 8
 
-Mexico - Revista cientifica - 2022
-Adolescencia y privacidad digital --> https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1405-66662022000200583&lang=pt
-
-Chile - Revista -2020
-Amenazas a la privacidad de los menores de edad a partir del Sharenting --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842020000200105&lang=pt
+Portugal - Articulo - 2017
+Proposta de modelo explicativo das perceções sobre gestão e políticas públicas em matéria de cibersegurança e cibercrime --> http://www.scielo.pt/scielo.php?script=sci_arttext&pid=S0872-34192017000100006&lang=es
 
 Mexico - Articulo cientifico - 2017
 Después de presionar el botón enviar, se pierde el control sobre la información personal y la privacidad: un caso de estudio en México --> http://www.scielo.pt/scielo.php?script=sci_arttext&pid=S1646-98952017000100009&lang=pt
@@ -59,22 +56,26 @@ Datos masivos con privacidad y no contra privacidad --> https://scielo.isciii.es
 Costa Rica - Articulo cientifico - 2019
 Como educar a nuestrosijos en ciberseguridad --> https://www.scielo.sa.cr/scielo.php?script=sci_arttext&pid=S1409-42582019000300339&lang=es
 
+Chile - Revista -2020
+Amenazas a la privacidad de los menores de edad a partir del Sharenting --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842020000200105&lang=pt
+
 Chile - Revista cientifica - 2020
 El delito de fraude informatico: Concepto y delimitacion --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842020000100151&lang=es
 
 Chile - Revista cientifica - 2021
 La responsiblidad de la Administacion del Estado por incidentes de ciberseguridad --> https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0719-25842021000100201&lang=pt
 
-Portugal - Articulo - 2017
-Proposta de modelo explicativo das perceções sobre gestão e políticas públicas em matéria de cibersegurança e cibercrime --> http://www.scielo.pt/scielo.php?script=sci_arttext&pid=S0872-34192017000100006&lang=es
-
 Mexico - Articulo - 2021
 Cybersecurity and E-commerce in Free Trade Agreements --> https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1870-05782020000200003&lang=es
 
-PROQUEST 17
+Mexico - Revista cientifica - 2022
+Adolescencia y privacidad digital --> https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1405-66662022000200583&lang=pt
 
-España - Revista cientifica - 2022
-Conocimiento y comportamiento de progenitores españoles en Redes Sociales en relación a los menores. Diseño y aplicación de un cuestionario --> https://www.proquest.com/docview/2685413017/436E67FAC4C04EDFPQ/2
+
+
+
+
+PROQUEST 17
 
 España - Libro - 2014
 Procesos y herramientas para la seguridad de redes --> https://www.proquest.com/docview/2131154599/EC74C5F1E29048BFPQ/1
@@ -82,44 +83,14 @@ Procesos y herramientas para la seguridad de redes --> https://www.proquest.com/
 Mexico - Periodico - 2021
 Cómo recuperar el control de la privacidad en redes sociales y apps --> https://www.proquest.com/docview/2483990901/436E67FAC4C04EDFPQ/5
 
-Colombia - Periodico - 2022
-De Telegram a Tik-Tok: las redes sociales que están utilizando los ciberdelincuentes para realizar actividades criminales --> https://www.proquest.com/docview/2668114724/436E67FAC4C04EDFPQ/13
-
-Mexico - Revista cientifica - 2022
-Ciberacoso en estudiantes. Entre amenazas e intimidación y ataques en los videojuegos --> https://www.proquest.com/docview/2693964370/B07307A78E274B48PQ/6
-
 España - Revista cientifica - 2021
 Privacy in social networks: analysis of the Spanish teenagers' digital selfrepresentation risks --> https://www.proquest.com/docview/2604079677/857683A58391453FPQ/1g
 
 Mexico - Periodico - 2021
 Invasión de privacidad en redes sociales --> https://www.proquest.com/docview/2477473578/857683A58391453FPQ/6
 
-Mexico - Periodico - 2022
-Cuídalos en Internet: Primarias: Bases Sólidas. Redes sociales. Es vital acompañar, de cerca, a los niños en su incursión al mundo digital --> https://www.proquest.com/docview/2625979200/857683A58391453FPQ/7
-
-Libro - Argentina - 2022
-Ciberdelitos : Análisis Doctrinario y Jurisprudencial --> https://www.proquest.com/docview/2675353321/B56AE32A1BB745CDPQ/3
-
-Revista especializada- Colombia - 2022
-El reto en educación online es la disciplina para acabar el curso’: Según Renzo Casapía, Head of Latin America de Coursera, gestión de datos, marketing digital, ciberseguridad y liderazgo son las habilidades que más demandan los colombianos en la plataforma. --> https://www.proquest.com/docview/2695846060/E9B2B02E0F684319PQ/1
-
-Libro-Argentina - 2022
-Ciberseguridad para Directivos : Riesgos, Control y Eficiencia de Las Tecnologías de la Información --> https://www.proquest.com/docview/2688056886/E9B2B02E0F684319PQ/3
-
 Revista Cientifica - Ecuador - 2021
 CIBERSEGURIDAD EN PLATAFORMAS EDUCATIVAS INSTITUCIONALES DE EDUCACIÓN SUPERIOR DE LA PROVINCIA DE TUNGURAHUA - ECUADOR --> https://www.proquest.com/docview/2700011533/E9B2B02E0F684319PQ/7
-
-Revista especializada - Colombia - 2022
-Firmas: ¿cómo contolar las ciberamenazas?: Hay tecnologías que contribuyen a evitar que los usuarios sean el principal ‘hueco’ de ciberseguridad para la red de las compañías --> https://www.proquest.com/docview/2708210871/9E8BD10544D64DD5PQ/3
-
-Revista especializada - Colombia - 2022
-La demanda de servicios de ciberseguridad creció 40%: Los ataques cibernéticos con fines extorsivos son uno de los principales focos por los cuales las empresas están aumentando sus presupuestos para la protección de datos. --> https://www.proquest.com/docview/2626853387/9E8BD10544D64DD5PQ/6
-
-Revista especializada --> Colombia - 2022
-A Reforzar la ciberseguridad --> https://www.proquest.com/docview/2668157517/9E8BD10544D64DD5PQ/10
-
-Revista --> España - 2022
-Ciberataques: el riesgo digital constante --> https://www.proquest.com/docview/2638318616/9E8BD10544D64DD5PQ/12
 
 Revista - Colombia - 2021
 Seguridad informática: un asunto que es inaplazable: En la actualidad, el mayor reto consiste en mantener la información confidencial de toda la empresa y su infraestructura digital a salvo. --> https://www.proquest.com/docview/2493391619/F754E579AB3D45C3PQ/2
@@ -136,6 +107,42 @@ Importance of cyber security awareness and e-learning motivation for cyber secur
 Revista cientifica - India - 2021
 Development of organization, social and individual cyber security awareness model (OSICSAM) for the elderly --> https://www.proquest.com/docview/2530626684/7AA3B385CD944F38PQ/8
 
+Libro - SouthAfrica - 2021
+Information Security Education for Cyber Resilience : 14th IFIP WG 11. 8 World Conference, WISE 2021, Virtual Event, June 22-24, 2021, Proceedings --> https://www.proquest.com/docview/2558575284/7AA3B385CD944F38PQ/3
+
+España - Revista cientifica - 2022
+Conocimiento y comportamiento de progenitores españoles en Redes Sociales en relación a los menores. Diseño y aplicación de un cuestionario --> https://www.proquest.com/docview/2685413017/436E67FAC4C04EDFPQ/2
+
+Colombia - Periodico - 2022
+De Telegram a Tik-Tok: las redes sociales que están utilizando los ciberdelincuentes para realizar actividades criminales --> https://www.proquest.com/docview/2668114724/436E67FAC4C04EDFPQ/13
+
+Mexico - Revista cientifica - 2022
+Ciberacoso en estudiantes. Entre amenazas e intimidación y ataques en los videojuegos --> https://www.proquest.com/docview/2693964370/B07307A78E274B48PQ/6
+
+Mexico - Periodico - 2022
+Cuídalos en Internet: Primarias: Bases Sólidas. Redes sociales. Es vital acompañar, de cerca, a los niños en su incursión al mundo digital --> https://www.proquest.com/docview/2625979200/857683A58391453FPQ/7
+
+Libro - Argentina - 2022
+Ciberdelitos : Análisis Doctrinario y Jurisprudencial --> https://www.proquest.com/docview/2675353321/B56AE32A1BB745CDPQ/3
+
+Revista especializada- Colombia - 2022
+El reto en educación online es la disciplina para acabar el curso’: Según Renzo Casapía, Head of Latin America de Coursera, gestión de datos, marketing digital, ciberseguridad y liderazgo son las habilidades que más demandan los colombianos en la plataforma. --> https://www.proquest.com/docview/2695846060/E9B2B02E0F684319PQ/1
+
+Libro-Argentina - 2022
+Ciberseguridad para Directivos : Riesgos, Control y Eficiencia de Las Tecnologías de la Información --> https://www.proquest.com/docview/2688056886/E9B2B02E0F684319PQ/3
+
+Revista especializada - Colombia - 2022
+Firmas: ¿cómo contolar las ciberamenazas?: Hay tecnologías que contribuyen a evitar que los usuarios sean el principal ‘hueco’ de ciberseguridad para la red de las compañías --> https://www.proquest.com/docview/2708210871/9E8BD10544D64DD5PQ/3
+
+Revista especializada - Colombia - 2022
+La demanda de servicios de ciberseguridad creció 40%: Los ataques cibernéticos con fines extorsivos son uno de los principales focos por los cuales las empresas están aumentando sus presupuestos para la protección de datos. --> https://www.proquest.com/docview/2626853387/9E8BD10544D64DD5PQ/6
+
+Revista especializada --> Colombia - 2022
+A Reforzar la ciberseguridad --> https://www.proquest.com/docview/2668157517/9E8BD10544D64DD5PQ/10
+
+Revista --> España - 2022
+Ciberataques: el riesgo digital constante --> https://www.proquest.com/docview/2638318616/9E8BD10544D64DD5PQ/12
+
 Libro - Inglaterra - 2022
 The Art of Cyber Security : A Practical Guide to Winning the War on Cyber Crime --> https://www.proquest.com/docview/2675166008/7AA3B385CD944F38PQ/20
 
@@ -145,8 +152,7 @@ BASIC CYBER DEFENCE EDUCATION FOR EVERYONE --> https://www.proquest.com/docview/
 Revista especializada - EEUU - 2022
 Cyber Companies and Universities Are Building ‘Cyber Talent Hub'; Cyber firms will make practical training on their technology available to students in an attempt to address a skills shortage. The effort comes as fears mount that global competitors like China are outpacing the West on talent --> https://www.proquest.com/docview/2691422390/7AA3B385CD944F38PQ/27
 
-Libro - SouthAfrica - 2021
-Information Security Education for Cyber Resilience : 14th IFIP WG 11. 8 World Conference, WISE 2021, Virtual Event, June 22-24, 2021, Proceedings --> https://www.proquest.com/docview/2558575284/7AA3B385CD944F38PQ/3
+
 
 
 REDALYC 10
@@ -160,32 +166,29 @@ Educación, privacidad y redes sociales: una reflexión arendtiana --> https://w
 España - Articulo cientifico - 2017
 Datos masivos con privacidad y no contra privacidad --> https://www.redalyc.org/journal/783/78351101008/
 
+Brasil - Revista - 2017
+La política brasileña de ciberseguridad como estrategia de liderazgo regional --> https://www.redalyc.org/journal/5526/552656641002/
+
+Colombia - Revista (Diario) - 2017
+Desarrollo de un Juego Formativo para Aportar a la Concienciación en Cibersegu-ridad al Personal de la Escuela Militar de Aviación (Emavi) "Marco Fidel Suárez" de la Fuerza Aérea Colombiana en la ciudad de Cali --> https://www.redalyc.org/articulo.oa?id=673571175011
+
+Mexico - Revista - 2018
+CONCEPTUALIZACIÓN DE UNA ESTRATEGIA DE CIBERSEGURIDAD PARA LA SEGURIDAD NACIONAL DE MÉXICO --> https://www.redalyc.org/journal/654/65458498003/
+
 Colombia - Articulo cientifico - 2019
 Prevención de riesgos por ciberseguridad desde la auditoria forense: conjugando el talento humano organizacional --> https://www.redalyc.org/journal/5713/571361695004/
 
 Mexico - Articulo cientifico - 2019
 Hechos ciberfísicos: una propuesta de análisis para ciberamenazas en las Estrategias Nacionales de Ciberseguridad --> https://www.redalyc.org/journal/5526/552661588002/
 
-Mexico - Revista - 2018
-CONCEPTUALIZACIÓN DE UNA ESTRATEGIA DE CIBERSEGURIDAD PARA LA SEGURIDAD NACIONAL DE MÉXICO --> https://www.redalyc.org/journal/654/65458498003/
-
-Brasil - Revista - 2017
-La política brasileña de ciberseguridad como estrategia de liderazgo regional --> https://www.redalyc.org/journal/5526/552656641002/
+OAS(Organnizacion de los estados americanos) - 2020
+Educacion en ciberseguridad OEA --> https://www.oas.org/es/sms/cicte/docs/20200925-ESP-White-Paper-Educacion-en-Ciberseguridad.pdf
 
 Colombia - Articulo de investigacion - 2021
 CyberDrone: una plataforma de ciberseguridad para detección de ataques a drones --> https://www.redalyc.org/journal/852/85269429003/
 
 Ecuador - Revista - 2021
 Tecnología de contenedores y su aplicación en el aprendizaje de ciberseguridad: una revisión sistemática de literatura --> https://www.redalyc.org/journal/5122/512267931004/
-
-Colombia - Revista (Diario) - 2017
-Desarrollo de un Juego Formativo para Aportar a la Concienciación en Cibersegu-ridad al Personal de la Escuela Militar de Aviación (Emavi) "Marco Fidel Suárez" de la Fuerza Aérea Colombiana en la ciudad de Cali --> https://www.redalyc.org/articulo.oa?id=673571175011
-
-
-
-OAS(Organnizacion de los estados americanos) - 2020
-Educacion en ciberseguridad OEA --> https://www.oas.org/es/sms/cicte/docs/20200925-ESP-White-Paper-Educacion-en-Ciberseguridad.pdf
-
 
 
 MINISTERIO PUBLICO - 2021
