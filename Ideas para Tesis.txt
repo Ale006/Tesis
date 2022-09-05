@@ -41,8 +41,16 @@ Datos de pandas security --> https://www.pandasecurity.com/es/mediacenter/mobile
 OCU NUUB --> https://www.ocu.org/organizacion/prensa/notas-de-prensa/2018/privacidad070318#
 
 
+Digitalia
+
+España - 2019
+Derecho de daños tecnológicos, ciberseguridad e insurtech --> https://digitalia.bibliotecaupn.elogim.com/a/59927/derecho-de-danos-tecnologicos--ciberseguridad-e-insurtech
+
 FUENTES INVESTIGADAS PERO NO CITADAS
 SCIELO 8
+
+Peru - Articulo - 2021
+Serie de Redacción Científica: Revisiones Sistemáticas --> http://www.scielo.org.pe/scielo.php?script=sci_arttext&pid=S2227-47312021000100017#B5
 
 Portugal - Articulo - 2017
 Proposta de modelo explicativo das perceções sobre gestão e políticas públicas em matéria de cibersegurança e cibercrime --> http://www.scielo.pt/scielo.php?script=sci_arttext&pid=S0872-34192017000100006&lang=es
@@ -72,7 +80,10 @@ Mexico - Revista cientifica - 2022
 Adolescencia y privacidad digital --> https://www.scielo.org.mx/scielo.php?script=sci_arttext&pid=S1405-66662022000200583&lang=pt
 
 
+SCIENCEDIRECT
 
+España - 2021 
+Declaración PRISMA 2020: una guía actualizada para la publicación de revisiones sistemáticas --> https://www.sciencedirect.com/science/article/pii/S0300893221002748?via%3Dihub
 
 
 PROQUEST 17
