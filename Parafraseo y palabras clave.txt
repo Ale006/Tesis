@@ -1,0 +1,29 @@
+Es una evaluación comprensible, reproducible y crítica de la información mas relevante en base a un tema, que busca responder a una pregunta de investigación específica.
+
+amenaza o posbilidad de que, a consecuencia del uso de tecnologias de informacion, por una accion, ya sea intencionada o no, genere un daño, tanto a los sistemas tecnologicos, información sensible, usuarios o tereros.
+
+Los efectos de los ciberataques dara lugar a daños patrimoniales, corporales, morales, o los relativos a la perdida o robo de datos personales; donde el primero afectará directamente a la propiedad, el segundo a la integridad fisica y el tercero implica un daño interno o psicologico.
+
+
+
+
+"Seguridad informática"
+"cybersecurity"
+"redes sociales"
+"social networks"
+"privacidad"
+"privacy"
+
+
+CADENA DE BUSQUEDA: SCOPUS
+
+( TITLE-ABS-KEY ( "Seguridad informática" )  OR  TITLE-ABS-KEY ( "cybersecurity" )  AND  TITLE-ABS-KEY ( "redes sociales" )  OR  TITLE-ABS-KEY ( "social networks" )  AND  TITLE-ABS-KEY ( "privacidad" )  OR  TITLE-ABS-KEY ( "privacy" ) ) 
+
+SCIELO
+
+("Seguridad informática") OR ("cybersecurity") AND ("privacidad") OR ("privacy")
+
+
+
+
+
