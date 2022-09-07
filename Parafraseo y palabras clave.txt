@@ -23,7 +23,15 @@ SCIELO
 
 ("Seguridad informática") OR ("cybersecurity") AND ("privacidad") OR ("privacy")
 
+PROQUEST
 
+ti("Seguridad informática") OR ti("cybersecurity") AND ti("redes sociales") OR ti("social networks") AND ti("privacidad") OR ti("privacy")
 
+SCIENCEDIRECT
+
+"Seguridad informática" OR "cybersecurity" AND "redes sociales" OR "social networks" AND "privacidad" OR "privacy"
+
+EBSCO
+"Seguridad informática" OR "cybersecurity" AND "redes sociales" OR "social networks" AND "privacidad" OR "privacy"
 
 
